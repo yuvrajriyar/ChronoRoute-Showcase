@@ -1,6 +1,6 @@
 # ChronoRoute
 
-**Work in progress · v0.2** · [Try the departure slider](https://yuvrajriyar.vercel.app/projects/chronoroute)
+**Work in progress · v0.3** · [Try the departure slider](https://yuvrajriyar.vercel.app/projects/chronoroute)
 
 On drives from Fresno to Tustin, I kept wondering whether I could spend less time behind the wheel by leaving later. The answer depends on how much later I am willing to arrive.
 
@@ -27,6 +27,8 @@ flowchart LR
 ```
 
 The prototype supports sample trips, user-entered estimates and comparisons with recorded journeys. The public case study uses a fixed example.
+
+**Reading the charts:** Compare separates driving duration from local arrival time. Optimum highlights the selected departure and marks missed deadlines in red. The planner compares individual departure times, so the lines between them are visual guides.
 
 ## Reproduce the comparison
 
