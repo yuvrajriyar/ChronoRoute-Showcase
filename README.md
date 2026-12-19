@@ -4,7 +4,9 @@
 
 On drives from Fresno to Tustin, I kept wondering whether I could spend less time behind the wheel by leaving later. The answer depends on how much later I am willing to arrive.
 
-![Mountain highway at dusk](https://raw.githubusercontent.com/yuvrajriyar/portfolio-website/main/public/chrono-dusk.webp)
+[![Public case study preview](preview.png)](https://yuvrajriyar.vercel.app/projects/chronoroute)
+
+The public demo illustrates the original comparison. The chart notes below describe the v0.3 development build.
 
 ## Two possible departures
 
